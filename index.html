@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>AI기초탄탄 - to do리스트를 만들자</title>
+  </head>
+  <body>
+    <section class="section-logout hidden">
+      <!--로그인되어 있으면 로그아웃하기 / 로그아웃 상태에서는 숨김-->
+      <button id="logout-btn">로그아웃</button>
+    </section>
+    <section>
+      <div id="clock"></div>
+      <div id="today"></div>
+    </section>
+    <section>현재 위치와 날씨</section>
+    <section class="section-greeting hidden">
+      <!--로그인 되어 있으면 인사하기-->
+      <span id="say-hi"></span>
+    </section>
+    <section class="section-login">
+      <!--로그인 되어 있지 않으면 이름을 묻자-->
+      <form id="login-form">
+        <label for="login-input" id="whats-your-name">이름이 뭐예요?</label>
+        <input
+          type="text"
+          name="login-input"
+          id="login-input"
+          placeholder="내 이름"
+          required
+        />
+        <button type="submit" id="login-btn">알려주기</button>
+      </form>
+    </section>
+    <section class="section-tasks hidden">
+      <div>
+        새 할 일을 입력하는 곳 input, button
+        <form id="task-form">
+          <label for="task-input" id="whats-your-task"></label>
+          <input
+            type="text"
+            name="task-input"
+            id="task-input"
+            placeholder="오늘 이것만은"
+            required
+          />
+          <button type="submit" id="task-btn">꼭 하기</button>
+        </form>
+      </div>
+      <div>
+        먼저 입력한 할일을 출력하는 리스트 ul > li
+        <ul id="task-list"></ul>
+      </div>
+    </section>
+    <script src="clock.js"></script>
+    <script src="login.js"></script>
+    <script src="task.js"></script>
+  </body>
+</html>
